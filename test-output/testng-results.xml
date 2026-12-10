@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="5" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-10T12:13:56 IST" name="Default suite" finished-at="2026-12-10T12:14:07 IST" duration-ms="10781">
+    <groups>
+    </groups>
+    <test started-at="2026-12-10T12:13:56 IST" name="Default test" finished-at="2026-12-10T12:14:07 IST" duration-ms="10781">
+      <class name="Test.Ktest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:13:56 IST" name="setup" finished-at="2026-12-10T12:14:01 IST" duration-ms="4786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objects()[pri:0, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:01 IST" name="objects" finished-at="2026-12-10T12:14:01 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objects -->
+        <test-method signature="linkscount()[pri:1, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:01 IST" name="linkscount" finished-at="2026-12-10T12:14:01 IST" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkscount -->
+        <test-method is-config="true" signature="objects()[pri:0, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:02 IST" name="objects" finished-at="2026-12-10T12:14:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objects -->
+        <test-method signature="logo()[pri:2, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:02 IST" name="logo" finished-at="2026-12-10T12:14:02 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logo -->
+        <test-method is-config="true" signature="objects()[pri:0, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:02 IST" name="objects" finished-at="2026-12-10T12:14:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objects -->
+        <test-method signature="registerclicks()[pri:3, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:02 IST" name="registerclicks" finished-at="2026-12-10T12:14:02 IST" duration-ms="580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerclicks -->
+        <test-method is-config="true" signature="objects()[pri:0, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:02 IST" name="objects" finished-at="2026-12-10T12:14:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objects -->
+        <test-method signature="registrationprocess()[pri:4, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:02 IST" name="registrationprocess" finished-at="2026-12-10T12:14:04 IST" duration-ms="1453" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element is not clickable at point (713, 656)
+  (Session info: chrome=159.0.8154.59)
+Build info: version: '4.48.0', revision: '27f5213 27f5213055e28398a5105b7892b7a3bb2012a6ef'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c17172c2ed09d2b6e547a78bacc887b0, clickElement {id=f.7BAB2B04DC845B30E6E73AD30DC162FA.d.15EF8E7A1C90A1ECED757A8EFC7CE552.e.1383}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57519}, goog:processID: 16556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57519/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c17172c2ed09d2b6e547a78bacc887b0)] -> xpath: //*[@id="registerForm"]/button]
+Session ID: c17172c2ed09d2b6e547a78bacc887b0]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (713, 656)
+  (Session info: chrome=159.0.8154.59)
+Build info: version: '4.48.0', revision: '27f5213 27f5213055e28398a5105b7892b7a3bb2012a6ef'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c17172c2ed09d2b6e547a78bacc887b0, clickElement {id=f.7BAB2B04DC845B30E6E73AD30DC162FA.d.15EF8E7A1C90A1ECED757A8EFC7CE552.e.1383}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57519}, goog:processID: 16556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57519/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c17172c2ed09d2b6e547a78bacc887b0)] -> xpath: //*[@id="registerForm"]/button]
+Session ID: c17172c2ed09d2b6e547a78bacc887b0
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+at Page.KhomePage.registration(KhomePage.java:68)
+at Test.Ktest.registrationprocess(Ktest.java:35)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationprocess -->
+        <test-method is-config="true" signature="objects()[pri:0, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:04 IST" name="objects" finished-at="2026-12-10T12:14:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objects -->
+        <test-method signature="backclick()[pri:5, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:04 IST" name="backclick" finished-at="2026-12-10T12:14:05 IST" duration-ms="859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backclick -->
+        <test-method signature="cartclicks()[pri:6, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:05 IST" name="cartclicks" finished-at="2026-12-10T12:14:07 IST" duration-ms="2569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartclicks -->
+        <test-method is-config="true" signature="objects()[pri:0, instance:Test.Ktest@1165b38]" started-at="2026-12-10T12:14:05 IST" name="objects" finished-at="2026-12-10T12:14:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objects -->
+      </class> <!-- Test.Ktest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
